@@ -18,5 +18,7 @@ My focus is mechanical design, manufacturing and engineering analysis. I work on
 
 [Explore my laboratory experiments and computational studies](https://github.com/d13khan/d13khan.github.io/tree/main/projects/engineering-journey)
 
+[Browse my MATLAB engineering utilities](https://github.com/d13khan/d13khan.github.io/tree/main/projects/matlab-recovery)
+
 ## Tools
 Onshape, CATIA V5, SolidWorks, AutoCAD, MATLAB, OpenRocket, XFOIL and ANSYS Fluent.
