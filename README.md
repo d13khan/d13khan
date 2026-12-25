@@ -14,5 +14,9 @@ My focus is mechanical design, manufacturing and engineering analysis. I work on
 - [Hyperion and Hermes](https://github.com/d13khan/d13khan.github.io/tree/main/projects/rocketry) — Worked on two TMU MARS teams. Hyperion reached 209.7 m against a 198 m prediction.
 - [Orbital mechanics](https://github.com/d13khan/d13khan.github.io/tree/main/projects/orbits) — Modelled how destination radius changes the time of flight for a direct transfer.
 
+## Engineering journey
+
+[Explore my laboratory experiments and computational studies](https://github.com/d13khan/d13khan.github.io/tree/main/projects/engineering-journey)
+
 ## Tools
 Onshape, CATIA V5, SolidWorks, AutoCAD, MATLAB, OpenRocket, XFOIL and ANSYS Fluent.
